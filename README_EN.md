@@ -95,12 +95,12 @@ Quick view: crux = control vs financial safety + the five persona names + one ke
 Step 1 · 5 personas, each with a stance line (serves × yardstick): indie founder (product viability) / startup researcher (capital return) / contrarian / financial planner (household cashflow) / career historian (precedents) — ends: reply "swap" to change an angle, "custom" to pick your own five
 Step 2 · Conflict map: matrix (①vs③ success cases vs survivor bias…, conflicts framed as yardsticks clashing) | resolving question: how many months of runway? | consensus: the risk is income, not ability | blind spot: nobody asked "is quitting the only way in"
 Step 3 · Briefing: 60-sec summary / findings table / hidden link / action / frontier question / blind spot / most valuable question
-Step 4 · Self-check: scored with reasons / shakiest claim / dominant angle / add a 6th? / an intentional outsider probing the shared premise (its stance: serves the framework itself) / reviewer score
+Step 4 · Self-check: scored with reasons / shakiest claim / dominant angle / add a 6th? / an intentional outsider probing the shared premise (its stance: serves the framework itself; it must not reuse a recent archetype and picks the coordinate farthest from this topic's shared premise) / reviewer score
 ```
 
 ## Compatibility
 
-- Single self-contained `SKILL.md`; zero dependencies, no network, no extra files produced.
+- Single self-contained `SKILL.md`; zero dependencies, no network, no extra files; Chinese prose style is built into the "Output style" section, fully self-contained with no out-of-package dependency.
 - Follows the language of your input (Chinese in → Chinese out, English in → English out).
 - Passed release testing (standard + extended): no P0/P1/P2, token efficiency good.
 
